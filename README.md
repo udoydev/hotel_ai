@@ -76,8 +76,8 @@ hotel-ai/
 ## Quick Start (Clone & Run)
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/<YOUR_REPO_NAME>.git
-cd <YOUR_REPO_NAME>
+git clone https://github.com/udoydev/hotel_ai.git
+cd hotel_ai
 ```
 
 ### Step 1 — Set up the Database (choose Option A or Option B)
